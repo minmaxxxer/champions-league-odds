@@ -1,0 +1,72 @@
+source_name,country,football_data_name,checked,source,team_id
+Anderlecht,Bel,Anderlecht,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L132,vslqAKNo
+Cercle Brugge KSV,Bel,Cercle Brugge,yes,https://github.com/tyboro2002/football_predictor/blob/0b1cdfc266b853b60a86805226bcd5ad73ccb05f/settings.py#L28,IXnm9vwh
+Club Brugge KV,Bel,Club Brugge,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L131,rgTHIK74
+Genk,Bel,Genk,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L132,r3jWUIiN
+Royale Union SG,Bel,St. Gilloise,yes,https://github.com/tcharos/AI-Powered-Sports-Predictions/blob/09e0c8ff99990105522726e74b5a8e54096e44cb/ml_project/team_aliases.py#L33,407h8Ird
+Arsenal,Eng,Arsenal,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L121,hA1Zm19f
+Aston Villa,Eng,Aston Villa,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L122,W00wmLO0
+Chelsea,Eng,Chelsea,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L122,4fGZN2oK
+Liverpool,Eng,Liverpool,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L122,lId4TMwf
+Manchester City,Eng,Man City,yes,https://github.com/tcharos/AI-Powered-Sports-Predictions/blob/09e0c8ff99990105522726e74b5a8e54096e44cb/ml_project/team_aliases.py#L21,Wtn9Stg0
+Manchester Utd,Eng,Man United,yes,https://github.com/tcharos/AI-Powered-Sports-Predictions/blob/09e0c8ff99990105522726e74b5a8e54096e44cb/ml_project/team_aliases.py#L22,ppjDR086
+Newcastle,Eng,Newcastle,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L123,p6ahwuwJ
+Nottingham,Eng,Nott'm Forest,yes,https://github.com/tcharos/AI-Powered-Sports-Predictions/blob/09e0c8ff99990105522726e74b5a8e54096e44cb/ml_project/team_aliases.py#L23,UsushcZr
+Tottenham,Eng,Tottenham,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L122,UDg08Ohm
+Ath Bilbao,Esp,Ath Bilbao,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L117,IP5zl0cJ
+Atl. Madrid,Esp,Ath Madrid,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L116,jaarqpLQ
+Barcelona,Esp,Barcelona,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L116,SKbpVP5K
+Betis,Esp,Betis,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L117,vJbTeCGP
+Celta Vigo,Esp,Celta,yes,https://github.com/tcharos/AI-Powered-Sports-Predictions/blob/09e0c8ff99990105522726e74b5a8e54096e44cb/ml_project/team_aliases.py#L35,8pvUZFhf
+Girona,Esp,Girona,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L33,nNNpcUSL
+Real Madrid,Esp,Real Madrid,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L116,W8mj7MDD
+Real Sociedad,Esp,Sociedad,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L117,jNvak2f3
+Villarreal,Esp,Villarreal,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L118,lUatW5jE
+Brest,Fra,Brest,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L115,Cr4VGaUl
+Lille,Fra,Lille,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L114,pfDZL71o
+Lyon,Fra,Lyon,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L114,2akflumR
+Marseille,Fra,Marseille,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L114,SblU3Hee
+Monaco,Fra,Monaco,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L113,2PIvr8o4
+Nice,Fra,Nice,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L115,YagoQJpq
+PSG,Fra,Paris SG,yes,https://github.com/tcharos/AI-Powered-Sports-Predictions/blob/09e0c8ff99990105522726e74b5a8e54096e44cb/ml_project/team_aliases.py#L26,CjhkPw0k
+Bayer Leverkusen,Ger,Leverkusen,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L125,4jcj2zMd
+Bayern Munich,Ger,Bayern Munich,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L124,nVp0wiqd
+Dortmund,Ger,Dortmund,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L125,nP1i5US1
+Eintracht Frankfurt,Ger,Ein Frankfurt,yes,https://github.com/tcharos/AI-Powered-Sports-Predictions/blob/09e0c8ff99990105522726e74b5a8e54096e44cb/ml_project/team_aliases.py#L39,8vndvXTk
+Freiburg,Ger,Freiburg,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L126,fiEQZ7C7
+Hoffenheim,Ger,Hoffenheim,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L127,hQAtP9Sl
+RB Leipzig,Ger,RB Leipzig,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L125,KbS1suSm
+Stuttgart,Ger,Stuttgart,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L126,nJQmYp1B
+Olympiacos Piraeus,Gre,Olympiakos,yes,https://github.com/tcharos/AI-Powered-Sports-Predictions/blob/09e0c8ff99990105522726e74b5a8e54096e44cb/ml_project/team_aliases.py#L30,hnzvnHPS
+PAOK,Gre,PAOK,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L135,Kry6HxA9
+Panathinaikos,Gre,Panathinaikos,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L135,SENMmweG
+AC Milan,Ita,Milan,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L119,8Sa8HInO
+AS Roma,Ita,Roma,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L120,zVqqL0ma
+Atalanta,Ita,Atalanta,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L120,8C9JjMXu
+Bologna,Ita,Bologna,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L121,0M9xNN8N
+Inter,Ita,Inter,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L119,Iw7eKK25
+Juventus,Ita,Juventus,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L119,C06aJvIB
+Lazio,Ita,Lazio,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L120,URcSl02h
+Napoli,Ita,Napoli,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L119,69Dxbc61
+AZ Alkmaar,Ned,AZ Alkmaar,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L130,2RxOow1i
+Ajax,Ned,Ajax,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L130,8UOvIwnb
+Feyenoord,Ned,Feyenoord,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L130,8zjySeoN
+G.A. Eagles,Ned,Go Ahead Eagles,yes,https://github.com/tcharos/AI-Powered-Sports-Predictions/blob/09e0c8ff99990105522726e74b5a8e54096e44cb/ml_project/team_aliases.py#L31,hG8POBb8
+PSV,Ned,PSV Eindhoven,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L130,M9UEHJWi
+Twente,Ned,Twente,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L131,dhOKTHGA
+Utrecht,Ned,Utrecht,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L131,p6QXMgOj
+Benfica,Por,Benfica,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L128,zBkyuyRI
+Braga,Por,Sp Braga,yes,https://github.com/tcharos/AI-Powered-Sports-Predictions/blob/09e0c8ff99990105522726e74b5a8e54096e44cb/ml_project/team_aliases.py#L36,dpUer7ht
+FC Porto,Por,Porto,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L128,S2NmScGp
+Sporting CP,Por,Sp Lisbon,yes,https://github.com/tcharos/AI-Powered-Sports-Predictions/blob/09e0c8ff99990105522726e74b5a8e54096e44cb/ml_project/team_aliases.py#L38,tljXuHBC
+Aberdeen,Sco,Aberdeen,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L133,AmdbMiWq
+Celtic,Sco,Celtic,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L132,QFKRRD8M
+Rangers,Sco,Rangers,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L133,8vAWQXNS
+Hearts,Sco,Hearts,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L63,0rGrwwNc
+Hibernian,Sco,Hibernian,yes,https://github.com/tyboro2002/football_predictor/blob/0b1cdfc266b853b60a86805226bcd5ad73ccb05f/settings.py#L107,f5Fnxcx4
+Kilmarnock,Sco,Kilmarnock,yes,https://github.com/tyboro2002/football_predictor/blob/0b1cdfc266b853b60a86805226bcd5ad73ccb05f/settings.py#L108,jX8ezy7G
+Besiktas,Tur,Besiktas,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L134,IDmErJCR
+Fenerbahce,Tur,Fenerbahce,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L133,MsbmracL
+Galatasaray,Tur,Galatasaray,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L133,riaqqurF
+Samsunspor,Tur,Samsunspor,yes,https://github.com/minanc2032/superlig-ml-predictor/blob/7eebddcaf61a0cde7ed25e1cba0120578e74266d/scripts/export_predictions.py#L42,pSc6z7bf
+Trabzonspor,Tur,Trabzonspor,yes,https://github.com/maximebasset1/extinction-des-feux/blob/2ac8a5fed7abfef1e907cf8482066531b96f8851/football/names.py#L65,MmsYDc03
