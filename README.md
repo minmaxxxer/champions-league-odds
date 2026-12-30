@@ -1,6 +1,6 @@
 # Champions League and Europa League odds in football-data.co.uk columns
 
-football-data.co.uk has no European cups. These four CSV files add **1,100 Champions League and Europa League matches** in the same columns, so a model built on its league files reads them without renaming `HomeTeam`, `FTR` or `B365CH`. Both cups include qualifying, the league phase and the knockout rounds, with opening and closing odds, match statistics and goals at 90 minutes.
+football-data.co.uk has no European cups. These four CSV files add **560 Champions League and 540 Europa League matches** in the same columns, so a model built on its league files reads them without renaming `HomeTeam`, `FTR` or `B365CH`. Both cups include qualifying, the league phase and the knockout rounds, with opening and closing odds, match statistics and goals at 90 minutes.
 
 The [notebook](notebook.ipynb) asks what bookmakers charge at each stage: at the close, the same eight firms take 7.08% in qualifying and 5.66% in the league phase.
 
@@ -32,7 +32,7 @@ print(games[["Div", "kickoff", "HomeTeam", "AwayTeam", "FTR"]].tail())
 
 ## Coverage across both seasons
 
-Counts refer to matches with all fields in the indicated group. Empty cells mean unavailable. A real goalless draw or level handicap can contain zero.
+Counts refer to the 1,100 matches of both cups and say how many have all fields of the group. Empty cells mean unavailable. A real goalless draw or level handicap can contain zero.
 
 | Fields | Matches | Closing where applicable |
 |---|---:|---:|
